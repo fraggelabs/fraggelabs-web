@@ -24,13 +24,13 @@ export const siteConfig: SiteConfig = {
   url: "https://fraggelabs.com",
   email: "hello@fraggelabs.com",
   hero: {
-    badge: "FOSS-First · Material 3 Expressive · AI-Built",
-    headline: "Modern, expressive Android apps.",
+    badge: "100% FOSS · Material 3 Expressive · AI-Built",
+    headline: "Modern, open-source Android apps.",
     subheadline:
-      "Independent software by Fraggelabs. Expressive Material 3 design, zero bloat, and a FOSS-first mindset—built with modern AI-assisted workflows.",
+      "Independent software by Fraggelabs. Expressive design, zero bloat, and 100% FOSS—built with modern AI-assisted workflows.",
   },
   footer: {
-    copyright: "© 2026 Fraggelabs · FOSS-first independent software.",
+    copyright: "© 2026 Fraggelabs · All projects are open source.",
   },
   links: {
     github: "https://github.com/fraggelabs",

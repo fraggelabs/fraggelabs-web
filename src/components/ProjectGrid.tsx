@@ -46,7 +46,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
             Selected Work
           </p>
           <h2 className="mt-1.5 font-display text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            Apps &amp; Projects
+            Open-Source Projects
           </h2>
         </div>
 
@@ -106,7 +106,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
             No projects in this category yet.
           </p>
           <p className="mt-1 text-sm text-muted">
-            Check back soon or explore all projects.
+            Check back soon or explore all open-source projects.
           </p>
         </div>
       )}

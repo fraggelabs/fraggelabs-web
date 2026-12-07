@@ -159,13 +159,6 @@ export default async function ProjectPage({
                 </span>
               )}
 
-              {project.pricing && (
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3.5 py-1 font-mono text-xs font-extrabold text-accent-ink shadow-sm">
-                  <Tag className="h-3.5 w-3.5" />
-                  {project.pricing}
-                </span>
-              )}
-
               <span className="inline-flex items-center gap-1.5 rounded-full bg-surface/80 px-3 py-1 font-mono text-xs font-semibold text-foreground/80 backdrop-blur-md">
                 <Calendar className="h-3 w-3" />
                 {project.year}
@@ -308,20 +301,10 @@ export default async function ProjectPage({
 
               {project.license && (
                 <div className="flex items-center justify-between py-3.5">
-                  <dt className="font-medium text-muted">License</dt>
+                  <dt className="font-medium text-muted">Open-Source License</dt>
                   <dd className="inline-flex items-center gap-1.5 rounded-full border border-accent/50 bg-accent/15 px-3 py-1 font-mono text-xs font-bold text-foreground dark:text-accent">
                     <Scale className="h-3.5 w-3.5" />
                     {project.license}
-                  </dd>
-                </div>
-              )}
-
-              {project.pricing && (
-                <div className="flex items-center justify-between py-3.5">
-                  <dt className="font-medium text-muted">Pricing</dt>
-                  <dd className="inline-flex items-center gap-1.5 rounded-full border border-accent/50 bg-accent/15 px-3 py-1 font-mono text-xs font-bold text-foreground dark:text-accent">
-                    <Tag className="h-3.5 w-3.5" />
-                    {project.pricing}
                   </dd>
                 </div>
               )}

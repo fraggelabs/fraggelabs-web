@@ -49,8 +49,6 @@ export interface Project {
   year: string;
   /** Optional open-source license identifier, e.g. "GPL-3.0", "MIT", "Apache-2.0" */
   license?: string;
-  /** Optional pricing/distribution model badge, e.g. "Free + Pro", "Freemium", "Paid" */
-  pricing?: string;
   tags: string[];
   cover: {
     src: string;
@@ -282,7 +280,7 @@ export const projects: Project[] = [
     license: "GPL-3.0",
     tags: ["Android", "Vector Drawing", "S Pen", "FOSS"],
     cover: {
-      src: "/images/projects/pensel/icon.svg",
+      src: "/images/projects/pensel/icon.png",
       alt: "Pensel Android vector drawing app icon",
       style: "app-icon",
       tint: {

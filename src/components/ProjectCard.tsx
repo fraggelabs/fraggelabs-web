@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Globe, Scale, Tag } from "lucide-react";
+import { ArrowUpRight, Globe, Scale } from "lucide-react";
 import type { CSSProperties } from "react";
 import { AndroidIcon } from "@/components/Icons";
 import {
@@ -99,17 +99,12 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
         {/* Bottom metadata pills */}
         <div className="mt-5 flex flex-wrap items-center gap-1.5 pt-3 border-t border-border/60">
-          {project.license ? (
+          {project.license && (
             <span className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent/15 px-2.5 py-1 font-mono text-[11px] font-semibold text-foreground dark:text-accent">
               <Scale className="h-3 w-3" />
               {project.license}
             </span>
-          ) : project.pricing ? (
-            <span className="inline-flex items-center gap-1 rounded-full border border-accent/40 bg-accent/15 px-2.5 py-1 font-mono text-[11px] font-semibold text-foreground dark:text-accent">
-              <Tag className="h-3 w-3" />
-              {project.pricing}
-            </span>
-          ) : null}
+          )}
           {project.tags.slice(0, 2).map((tag) => (
             <span
               key={tag}
