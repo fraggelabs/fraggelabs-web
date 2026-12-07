@@ -34,6 +34,7 @@ export const siteConfig: SiteConfig = {
   },
   links: {
     github: "https://github.com/fraggelabs",
-    googlePlay: "https://play.google.com/store/apps/developer?id=Fraggelabs",
+    // Uncomment when your Google Play developer page is live:
+    // googlePlay: "https://play.google.com/store/apps/developer?id=Fraggelabs",
   },
 };
