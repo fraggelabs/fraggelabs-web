@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="pp-bg" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="pp-ring" x1="120" y1="120" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="124" fill="url(#pp-bg)"/>
+  <circle cx="256" cy="256" r="154" fill="#064E3B" fill-opacity="0.22"/>
+  <circle cx="256" cy="256" r="118" stroke="url(#pp-ring)" stroke-width="34" stroke-linecap="round" stroke-dasharray="560 185" transform="rotate(-115 256 256)"/>
+  <rect x="210" y="210" width="92" height="92" rx="32" fill="#FACC15" transform="rotate(14 256 256)"/>
+  <path d="M236 258l16 16 32-36" stroke="#064E3B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

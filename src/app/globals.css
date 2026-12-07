@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #faf8f2;
+  --foreground: #111114;
+  --surface: #ffffff;
+  --surface-muted: #f2efe6;
+  --border: #e5dfd0;
+  --muted: #57534e;
+  --accent: #facc15;
+  --accent-hover: #eab308;
+  --accent-ink: #09090b;
+}
+
+.dark {
+  --background: #0a0a0c;
+  --foreground: #fafafa;
+  --surface: #141418;
+  --surface-muted: #1e1e24;
+  --border: #27272f;
+  --muted: #a1a1aa;
+  --accent: #facc15;
+  --accent-hover: #fde047;
+  --accent-ink: #09090b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-ink: var(--accent-ink);
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* Expressive custom selection highlight in brand yellow */
+::selection {
+  background-color: #facc15;
+  color: #09090b;
+}
+
+/* Per-project colorful M3 Expressive card surface using CSS custom properties */
+.project-tint-surface {
+  background-color: var(--tint-light);
+}
+
+.dark .project-tint-surface {
+  background-color: var(--tint-dark);
+}

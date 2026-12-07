@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 975" fill="none">
+  <rect width="450" height="975" rx="44" fill="#190E12"/>
+  <text x="36" y="42" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="16" font-weight="600">14:19</text>
+  <rect x="358" y="29" width="56" height="16" rx="8" fill="#3B1A24"/>
+  <rect x="362" y="33" width="40" height="8" rx="4" fill="#FB7185"/>
+
+  <text x="32" y="102" fill="#FACC15" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">MARKDOWN READY</text>
+  <text x="32" y="148" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="30" font-weight="800">v1.2 Release Checklist</text>
+
+  <!-- Summary Card -->
+  <rect x="28" y="178" width="394" height="166" rx="34" fill="#2E151E"/>
+  <rect x="52" y="202" width="110" height="28" rx="14" fill="#FB7185"/>
+  <text x="107" y="221" text-anchor="middle" fill="#2A0812" font-family="system-ui, sans-serif" font-size="12" font-weight="800">TL;DR SUMMARY</text>
+  <text x="52" y="264" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="17" font-weight="600">Prepare F-Droid Fastlane metadata,</text>
+  <text x="52" y="290" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="17" font-weight="600">update adaptive icons, and cut tag</text>
+  <text x="52" y="316" fill="#FECDD3" font-family="system-ui, sans-serif" font-size="17" font-weight="600">v1.2.0 after final Compose check.</text>
+
+  <!-- Action Items -->
+  <text x="32" y="388" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1">ACTION ITEMS</text>
+
+  <rect x="28" y="408" width="394" height="84" rx="26" fill="#241319"/>
+  <rect x="48" y="432" width="36" height="36" rx="12" fill="#FACC15"/>
+  <path d="M58 450l6 6 12-13" stroke="#09090B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="102" y="448" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Add F-Droid Fastlane metadata</text>
+  <text x="102" y="470" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="13">Priority · Release</text>
+
+  <rect x="28" y="506" width="394" height="84" rx="26" fill="#241319"/>
+  <rect x="48" y="530" width="36" height="36" rx="12" stroke="#FB7185" stroke-width="3"/>
+  <text x="102" y="546" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Generate adaptive launcher icons</text>
+  <text x="102" y="568" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="13">Design · Android 15+</text>
+
+  <rect x="28" y="604" width="394" height="84" rx="26" fill="#241319"/>
+  <rect x="48" y="628" width="36" height="36" rx="12" stroke="#FB7185" stroke-width="3"/>
+  <text x="102" y="644" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Publish signed APK on GitHub</text>
+  <text x="102" y="666" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="13">FOSS · Reproducible build</text>
+
+  <!-- Export Actions -->
+  <rect x="28" y="730" width="190" height="58" rx="29" fill="#3B1822"/>
+  <text x="123" y="765" text-anchor="middle" fill="#FECDD3" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Copy Markdown</text>
+  <rect x="232" y="730" width="190" height="58" rx="29" fill="#FACC15"/>
+  <text x="327" y="765" text-anchor="middle" fill="#09090B" font-family="system-ui, sans-serif" font-size="15" font-weight="800">Save to Vault</text>
+
+  <!-- File Path Footer -->
+  <rect x="28" y="828" width="394" height="68" rx="24" fill="#201016"/>
+  <text x="52" y="867" fill="#FDA4AF" font-family="monospace" font-size="13">~/Notes/2026-11-28-v1-2-release.md</text>
+</svg>

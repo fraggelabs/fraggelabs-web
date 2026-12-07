@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 975" fill="none">
+  <rect width="450" height="975" rx="44" fill="#190E12"/>
+  <text x="36" y="42" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="16" font-weight="600">14:21</text>
+  <rect x="358" y="29" width="56" height="16" rx="8" fill="#3B1A24"/>
+  <rect x="362" y="33" width="40" height="8" rx="4" fill="#FB7185"/>
+
+  <text x="32" y="102" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">LOCAL VAULT · 38 NOTES</text>
+  <text x="32" y="146" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="34" font-weight="800">Your Notes</text>
+
+  <!-- Pill Search Bar -->
+  <rect x="28" y="172" width="394" height="58" rx="29" fill="#2A141C"/>
+  <circle cx="62" cy="201" r="10" stroke="#FDA4AF" stroke-width="3"/>
+  <text x="86" y="207" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="16">Search notes, tags, transcripts...</text>
+
+  <!-- Colorful M3 Expressive Note Cards -->
+  <rect x="28" y="254" width="394" height="154" rx="34" fill="#331722"/>
+  <rect x="50" y="276" width="90" height="26" rx="13" fill="#FB7185"/>
+  <text x="95" y="294" text-anchor="middle" fill="#2A0812" font-family="system-ui, sans-serif" font-size="12" font-weight="800">#release</text>
+  <text x="50" y="336" fill="#FFF1F2" font-family="system-ui, sans-serif" font-size="22" font-weight="800">v1.2 Release Checklist</text>
+  <text x="50" y="366" fill="#FECDD3" font-family="system-ui, sans-serif" font-size="15">3 action items · 00:42 voice note</text>
+  <text x="50" y="390" fill="#FDA4AF" font-family="system-ui, sans-serif" font-size="13">Just now</text>
+
+  <rect x="28" y="426" width="190" height="196" rx="34" fill="#2E260A"/>
+  <rect x="48" y="448" width="76" height="26" rx="13" fill="#FACC15"/>
+  <text x="86" y="466" text-anchor="middle" fill="#09090B" font-family="system-ui, sans-serif" font-size="12" font-weight="800">#ideas</text>
+  <text x="48" y="510" fill="#FEF9C3" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Widget</text>
+  <text x="48" y="536" fill="#FEF9C3" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Concepts</text>
+  <text x="48" y="582" fill="#FDE047" font-family="system-ui, sans-serif" font-size="14">4 bullet points</text>
+
+  <rect x="232" y="426" width="190" height="196" rx="34" fill="#132B23"/>
+  <rect x="252" y="448" width="84" height="26" rx="13" fill="#34D399"/>
+  <text x="294" y="466" text-anchor="middle" fill="#052E16" font-family="system-ui, sans-serif" font-size="12" font-weight="800">#reading</text>
+  <text x="252" y="510" fill="#ECFDF5" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Local AI</text>
+  <text x="252" y="536" fill="#ECFDF5" font-family="system-ui, sans-serif" font-size="20" font-weight="800">Notes</text>
+  <text x="252" y="582" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="14">Whisper benchmarks</text>
+
+  <rect x="28" y="640" width="394" height="138" rx="34" fill="#1F1936"/>
+  <rect x="50" y="662" width="84" height="26" rx="13" fill="#A78BFA"/>
+  <text x="92" y="680" text-anchor="middle" fill="#1E1038" font-family="system-ui, sans-serif" font-size="12" font-weight="800">#design</text>
+  <text x="50" y="722" fill="#F5F3FF" font-family="system-ui, sans-serif" font-size="21" font-weight="800">Material 3 Motion Curves</text>
+  <text x="50" y="750" fill="#C4B5FD" font-family="system-ui, sans-serif" font-size="15">Spring physics notes for bottom sheets</text>
+
+  <!-- Floating Record FAB -->
+  <rect x="286" y="838" width="136" height="72" rx="36" fill="#FACC15"/>
+  <circle cx="322" cy="874" r="10" fill="#09090B"/>
+  <text x="372" y="880" text-anchor="middle" fill="#09090B" font-family="system-ui, sans-serif" font-size="16" font-weight="800">Record</text>
+</svg>
