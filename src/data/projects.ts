@@ -346,6 +346,14 @@ export const projects: Project[] = [
         width: 472,
         height: 1024,
       },
+      {
+        src: "/images/projects/pensel/phone-4.png",
+        alt: "Pensel phone sketchbook library in dark mode with mint New Drawing button",
+        caption: "Phone Sketchbook — Clean dark library & one-tap new drawing button",
+        orientation: "portrait",
+        width: 472,
+        height: 1024,
+      },
     ],
     links: [
       {
