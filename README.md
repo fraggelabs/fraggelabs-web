@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <a href="https://fraggelabs.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/readme-banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="docs/readme-banner-light.png" />
+      <img alt="Fraggelabs — Modern, open-source Android apps" src="docs/readme-banner-dark.png" width="100%" />
+    </picture>
+  </a>
 
-## Getting Started
+  <p>
+    <a href="https://fraggelabs.com"><img src="https://img.shields.io/badge/Live-fraggelabs.com-FACC15?style=for-the-badge&labelColor=0A0A0C" alt="Live site" /></a>
+    <img src="https://img.shields.io/badge/100%25-FOSS-22C55E?style=for-the-badge&labelColor=0A0A0C" alt="100% FOSS" />
+    <img src="https://img.shields.io/badge/Design-Material%203%20Expressive-3B82F6?style=for-the-badge&labelColor=0A0A0C" alt="Material 3 Expressive" />
+    <a href="LICENSE"><img src="https://img.shields.io/badge/Code%20License-MIT-A1A1AA?style=for-the-badge&labelColor=0A0A0C" alt="MIT Code License" /></a>
+  </p>
+</div>
 
-First, run the development server:
+---
+
+## About Fraggelabs
+
+This repository powers **[fraggelabs.com](https://fraggelabs.com)** — the official home for **Fraggelabs**, an independent studio building modern, 100% open-source Android apps with expressive Material 3 design, zero bloat, and modern AI-assisted workflows.
+
+Every app showcased here is free, open source, and built with respect for your privacy and your device.
+
+---
+
+## Featured Apps
+
+| App | Description | License | Links |
+| :--- | :--- | :---: | :--- |
+| **[Stellidex](https://fraggelabs.com/projects/stellidex)** | Live star map & stargazing companion with constellations, Milky Way, Tonight cloud planner (MET Norway), 3D planet details, and red night mode. | `GPL-3.0` | [Website](https://fraggelabs.com/projects/stellidex) · [GitHub](https://github.com/fraggelabs/stellidex) · *F-Droid soon* |
+| **[Kluddra](https://fraggelabs.com/projects/kluddra)** | Private, local-first notes & shopping lists with color-coded cards, per-note locking, dual-pane tablet layout, and optional self-hosted cloud sync. | `Apache-2.0` | [Website](https://fraggelabs.com/projects/kluddra) · [GitHub](https://github.com/fraggelabs/kluddra) · *F-Droid soon* |
+| **[Pensel](https://fraggelabs.com/projects/pensel)** | Vector-based sketching and drawing app for Android tablets & phones with S Pen shortcuts, right/left-handed tool docks, layers, and portable `.pensel`/`.zip` backups. | `GPL-3.0` | [Website](https://fraggelabs.com/projects/pensel) · [GitHub](https://github.com/fraggelabs/pensel) · *F-Droid soon* |
+
+---
+
+## About This Website
+
+The portfolio itself is designed to stay just as fast, clean, and zero-bloat as the apps it presents:
+
+- **100% static & database-free** — Built with Next.js 16 (`output: "export"`), TypeScript, and Tailwind CSS v4, hosted globally on Cloudflare Workers Static Assets.
+- **Single-file data driven** — All projects, screenshots, color tints, licenses, and store links live in [`src/data/projects.ts`](src/data/projects.ts).
+- **Material 3 Expressive styling** — Bold yellow/black dark & light theme with per-project color personalities and generous rounded shapes.
+- **Adaptive screenshot gallery & lightbox** — Displays portrait phone screenshots, portrait/landscape tablet layouts, and desktop web previews without cropping, with full keyboard lightbox navigation (`←`, `→`, `Esc`).
+
+---
+
+## Running Locally
+
+Curious how the site is built, or want to suggest a fix via pull request?
 
 ```bash
+git clone https://github.com/fraggelabs/fraggelabs-web.git
+cd fraggelabs-web
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser. To generate the production static export (`out/`), run `npm run build`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## License & Brand Assets
 
-## Learn More
+The **source code** of this website is licensed under the [MIT License](LICENSE) — feel free to learn from it or use the layout as inspiration for your own portfolio.
 
-To learn more about Next.js, take a look at the following resources:
+The **Fraggelabs** name, logos (`public/images/brand/`), README banners (`docs/`), and app artwork/screenshots (`public/images/projects/`) are **not** covered by the MIT license and remain the property of Fraggelabs (please replace them with your own branding and projects if you fork this repository).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<p align="center">
+  Built with care by <a href="https://fraggelabs.com">Fraggelabs</a> · <a href="mailto:hello@fraggelabs.com">hello@fraggelabs.com</a>
+</p>
