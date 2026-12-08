@@ -353,7 +353,7 @@ export default async function ProjectPage({
             </div>
             <Link
               href="/#projects"
-              className="rounded-full border border-border bg-surface px-4 py-2 text-xs font-bold text-foreground transition-colors hover:border-accent hover:bg-accent hover:text-accent-ink"
+              className="shrink-0 whitespace-nowrap rounded-full border border-border bg-surface px-4 py-2 text-xs font-bold text-foreground transition-colors hover:border-accent hover:bg-accent hover:text-accent-ink"
             >
               View all
             </Link>
