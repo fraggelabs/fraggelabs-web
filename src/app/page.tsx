@@ -8,22 +8,22 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="mx-auto max-w-6xl px-5 pt-16 pb-16 sm:px-8 sm:pt-24 sm:pb-24">
+      <section className="mx-auto max-w-6xl px-5 pt-10 pb-10 sm:px-8 sm:pt-12 sm:pb-12">
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2.5 rounded-full border border-border bg-surface px-4 py-1.5 font-mono text-xs font-semibold tracking-wide text-muted">
             <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
             <span>{siteConfig.hero.badge}</span>
           </div>
 
-          <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-foreground sm:text-6xl lg:text-[4.25rem]">
+          <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-foreground sm:text-6xl lg:text-[4rem]">
             {siteConfig.hero.headline}
           </h1>
 
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
             {siteConfig.hero.subheadline}
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-3.5">
+          <div className="mt-6 flex flex-wrap items-center gap-3.5">
             <a
               href="#projects"
               className="inline-flex items-center gap-2.5 rounded-full bg-accent px-7 py-3.5 text-sm font-extrabold text-accent-ink transition-all duration-200 hover:-translate-y-0.5 hover:bg-accent-hover active:scale-[0.98]"

@@ -40,7 +40,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
   return (
     <div>
       {/* Section Header + Adaptive M3 Expressive Filter Pills */}
-      <div className="mb-10 flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
+      <div className="mb-6 flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-end">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-muted">
             Selected Work

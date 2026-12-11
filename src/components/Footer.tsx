@@ -5,8 +5,8 @@ import { siteConfig } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="mt-24 border-t border-border/80 bg-surface/60">
-      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-5 py-10 sm:flex-row sm:items-center sm:px-8">
+    <footer className="mt-12 border-t border-border/80 bg-surface/60">
+      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-5 px-5 py-6 sm:flex-row sm:items-center sm:px-8">
         <div className="flex items-center gap-3">
           <Image
             src="/images/brand/icon.png"
