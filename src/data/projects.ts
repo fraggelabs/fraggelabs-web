@@ -5,6 +5,7 @@ export type ProjectStatus = "live" | "beta" | "coming-soon" | "in-development";
 export type ScreenshotOrientation = "portrait" | "landscape";
 
 export type ProjectLinkType =
+  | "obtainium"
   | "google-play"
   | "f-droid"
   | "website"
@@ -38,12 +39,21 @@ export interface ProjectCoverTint {
   accent: string;
 }
 
+export interface ProjectSpec {
+  label: string;
+  value: string;
+}
+
 export interface Project {
   slug: string;
   title: string;
   tagline: string;
   description: string[];
   highlights: string[];
+  /** Technical & privacy facts displayed in the "Under the Hood" sidebar panel */
+  specs?: ProjectSpec[];
+  /** Optional direct link to latest GitHub Releases page for manual APK downloads */
+  releasesUrl?: string;
   category: ProjectCategory;
   status: ProjectStatus;
   year: string;
@@ -98,8 +108,15 @@ export const projects: Project[] = [
       "Detailed planet & celestial object sheets with live elevation, distance, and telescope tips",
       "Red night mode to protect night vision, plus Material You dynamic colors and custom sky themes",
     ],
+    specs: [
+      { label: "Built with", value: "Kotlin · Jetpack Compose" },
+      { label: "Architecture", value: "Offline-first" },
+      { label: "Weather Data", value: "MET Norway API" },
+      { label: "Privacy", value: "Zero trackers · No ads" },
+    ],
+    releasesUrl: "https://github.com/fraggelabs/stellidex/releases/latest",
     category: "android",
-    status: "coming-soon",
+    status: "live",
     year: "2026",
     license: "GPL-3.0",
     tags: ["Android", "Astronomy", "FOSS", "Material You"],
@@ -150,16 +167,15 @@ export const projects: Project[] = [
     ],
     links: [
       {
-        label: "Source Code",
-        href: "https://github.com/fraggelabs/stellidex",
-        type: "github",
+        label: "Get it on Obtainium",
+        href: "https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/stellidex",
+        type: "obtainium",
         primary: true,
       },
       {
-        label: "Coming Soon on F-Droid",
-        href: "",
-        type: "f-droid",
-        comingSoon: true,
+        label: "Source Code",
+        href: "https://github.com/fraggelabs/stellidex",
+        type: "github",
       },
     ],
   },
@@ -178,8 +194,15 @@ export const projects: Project[] = [
       "Optional self-hosted server sync to keep your phone and tablet in sync on your own cloud",
       "Material 3 Expressive design with floating formatting toolbar and crisp light & dark modes",
     ],
+    specs: [
+      { label: "Android App", value: "Kotlin · Jetpack Compose" },
+      { label: "Sync Server", value: "Go · SQLite · Docker" },
+      { label: "Storage", value: "Local-first" },
+      { label: "Privacy", value: "Zero trackers · No ads" },
+    ],
+    releasesUrl: "https://github.com/fraggelabs/kluddra/releases/latest",
     category: "android",
-    status: "coming-soon",
+    status: "live",
     year: "2026",
     license: "Apache-2.0",
     tags: ["Android", "Notes", "Local-First", "Self-Hosted Sync"],
@@ -246,9 +269,9 @@ export const projects: Project[] = [
     ],
     links: [
       {
-        label: "Source Code",
-        href: "https://github.com/fraggelabs/kluddra",
-        type: "github",
+        label: "Get it on Obtainium",
+        href: "https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/kluddra",
+        type: "obtainium",
         primary: true,
       },
       {
@@ -256,6 +279,11 @@ export const projects: Project[] = [
         href: "",
         type: "f-droid",
         comingSoon: true,
+      },
+      {
+        label: "Source Code",
+        href: "https://github.com/fraggelabs/kluddra",
+        type: "github",
       },
     ],
   },
@@ -274,8 +302,15 @@ export const projects: Project[] = [
       "Floating tool palette with right-handed & left-handed layouts, custom paper styles, and hex/eyedropper color picker",
       "Portable .pensel files and full .zip sketchbook backup & restore to local storage, Nextcloud, or Google Drive",
     ],
+    specs: [
+      { label: "Built with", value: "Kotlin · Jetpack Compose" },
+      { label: "Canvas Engine", value: "Infinite vector canvas" },
+      { label: "File Formats", value: ".pensel · .zip backup" },
+      { label: "Privacy", value: "100% offline · Zero trackers" },
+    ],
+    releasesUrl: "https://github.com/fraggelabs/pensel/releases/latest",
     category: "android",
-    status: "coming-soon",
+    status: "live",
     year: "2026",
     license: "GPL-3.0",
     tags: ["Android", "Vector Drawing", "S Pen", "FOSS"],
@@ -357,16 +392,15 @@ export const projects: Project[] = [
     ],
     links: [
       {
-        label: "Source Code",
-        href: "https://github.com/fraggelabs/pensel",
-        type: "github",
+        label: "Get it on Obtainium",
+        href: "https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/pensel",
+        type: "obtainium",
         primary: true,
       },
       {
-        label: "Coming Soon on F-Droid",
-        href: "",
-        type: "f-droid",
-        comingSoon: true,
+        label: "Source Code",
+        href: "https://github.com/fraggelabs/pensel",
+        type: "github",
       },
     ],
   },

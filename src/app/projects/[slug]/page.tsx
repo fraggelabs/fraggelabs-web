@@ -6,6 +6,8 @@ import {
   ArrowLeft,
   Calendar,
   Check,
+  Cpu,
+  Download,
   ExternalLink,
   Globe,
   Scale,
@@ -17,6 +19,7 @@ import {
   FDroidIcon,
   GitHubIcon,
   GooglePlayIcon,
+  ObtainiumIcon,
 } from "@/components/Icons";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ScreenshotGallery } from "@/components/ScreenshotGallery";
@@ -63,6 +66,8 @@ export async function generateMetadata({
 
 function LinkIcon({ type }: { type: ProjectLinkType }) {
   switch (type) {
+    case "obtainium":
+      return <ObtainiumIcon className="h-4 w-4 shrink-0" />;
     case "google-play":
       return <GooglePlayIcon className="h-4 w-4 shrink-0" />;
     case "f-droid":
@@ -277,45 +282,35 @@ export default async function ProjectPage({
           )}
         </div>
 
-        {/* Metadata Sidebar Card */}
+        {/* Technical Specs Sidebar Card */}
         <aside className="lg:col-span-5">
           <div className="sticky top-24 rounded-[2rem] border border-border bg-surface p-6 sm:p-7">
-            <h2 className="font-display text-xl font-extrabold tracking-tight text-foreground">
-              Project Details
-            </h2>
+            <div className="flex items-center gap-2.5">
+              <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-surface-muted text-foreground">
+                <Cpu className="h-4 w-4" />
+              </span>
+              <h2 className="font-display text-xl font-extrabold tracking-tight text-foreground">
+                Under the Hood
+              </h2>
+            </div>
 
-            <dl className="mt-5 divide-y divide-border/70 text-sm">
-              <div className="flex items-center justify-between py-3.5">
-                <dt className="font-medium text-muted">Platform</dt>
-                <dd className="font-bold text-foreground">
-                  {CATEGORY_LABELS[project.category]}
-                </dd>
-              </div>
-
-              <div className="flex items-center justify-between py-3.5">
-                <dt className="font-medium text-muted">Status</dt>
-                <dd className="font-mono text-xs font-bold text-foreground">
-                  {STATUS_LABELS[project.status]}
-                </dd>
-              </div>
-
-              {project.license && (
-                <div className="flex items-center justify-between py-3.5">
-                  <dt className="font-medium text-muted">Open-Source License</dt>
-                  <dd className="inline-flex items-center gap-1.5 rounded-full border border-accent/50 bg-accent/15 px-3 py-1 font-mono text-xs font-bold text-foreground dark:text-accent">
-                    <Scale className="h-3.5 w-3.5" />
-                    {project.license}
-                  </dd>
-                </div>
-              )}
-
-              <div className="flex items-center justify-between py-3.5">
-                <dt className="font-medium text-muted">Year</dt>
-                <dd className="font-mono text-xs font-bold text-foreground">
-                  {project.year}
-                </dd>
-              </div>
-            </dl>
+            {project.specs && project.specs.length > 0 && (
+              <dl className="mt-5 divide-y divide-border/70 text-sm">
+                {project.specs.map((spec) => (
+                  <div
+                    key={spec.label}
+                    className="flex items-center justify-between gap-4 py-3.5"
+                  >
+                    <dt className="shrink-0 font-medium text-muted">
+                      {spec.label}
+                    </dt>
+                    <dd className="text-right font-mono text-xs font-semibold text-foreground">
+                      {spec.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            )}
 
             {project.tags.length > 0 && (
               <div className="mt-5 border-t border-border/70 pt-5">
@@ -333,6 +328,20 @@ export default async function ProjectPage({
                     </span>
                   ))}
                 </div>
+              </div>
+            )}
+
+            {project.releasesUrl && (
+              <div className="mt-6 border-t border-border/70 pt-5">
+                <a
+                  href={project.releasesUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-surface-muted/70 px-4 py-2.5 text-xs font-bold text-foreground transition-all duration-200 hover:-translate-y-0.5 hover:border-accent hover:bg-accent hover:text-accent-ink"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Download APK (GitHub Releases)
+                </a>
               </div>
             )}
           </div>

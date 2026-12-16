@@ -29,9 +29,9 @@ Every app showcased here is free, open source, and built with respect for your p
 
 | App | Description | License | Links |
 | :--- | :--- | :---: | :--- |
-| **[Stellidex](https://fraggelabs.com/projects/stellidex)** | Live star map & stargazing companion with constellations, Milky Way, Tonight cloud planner (MET Norway), 3D planet details, and red night mode. | `GPL-3.0` | [Website](https://fraggelabs.com/projects/stellidex) · [GitHub](https://github.com/fraggelabs/stellidex) · *F-Droid soon* |
-| **[Kluddra](https://fraggelabs.com/projects/kluddra)** | Private, local-first notes & shopping lists with color-coded cards, per-note locking, dual-pane tablet layout, and optional self-hosted cloud sync. | `Apache-2.0` | [Website](https://fraggelabs.com/projects/kluddra) · [GitHub](https://github.com/fraggelabs/kluddra) · *F-Droid soon* |
-| **[Pensel](https://fraggelabs.com/projects/pensel)** | Vector-based sketching and drawing app for Android tablets & phones with S Pen shortcuts, right/left-handed tool docks, layers, and portable `.pensel`/`.zip` backups. | `GPL-3.0` | [Website](https://fraggelabs.com/projects/pensel) · [GitHub](https://github.com/fraggelabs/pensel) · *F-Droid soon* |
+| **[Stellidex](https://fraggelabs.com/projects/stellidex)** | Live star map & stargazing companion with constellations, Milky Way, Tonight cloud planner (MET Norway), 3D planet details, and red night mode. | `GPL-3.0` | [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/stellidex) · [GitHub](https://github.com/fraggelabs/stellidex) · [Website](https://fraggelabs.com/projects/stellidex) |
+| **[Kluddra](https://fraggelabs.com/projects/kluddra)** | Private, local-first notes & shopping lists with color-coded cards, per-note locking, dual-pane tablet layout, and optional self-hosted cloud sync. | `Apache-2.0` | [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/kluddra) · *F-Droid soon* · [GitHub](https://github.com/fraggelabs/kluddra) · [Website](https://fraggelabs.com/projects/kluddra) |
+| **[Pensel](https://fraggelabs.com/projects/pensel)** | Vector-based sketching and drawing app for Android tablets & phones with S Pen shortcuts, right/left-handed tool docks, layers, and portable `.pensel`/`.zip` backups. | `GPL-3.0` | [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/fraggelabs/pensel) · [GitHub](https://github.com/fraggelabs/pensel) · [Website](https://fraggelabs.com/projects/pensel) |
 
 ---
 
