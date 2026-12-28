@@ -405,6 +405,92 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "kurva",
+    title: "Kurva",
+    tagline:
+      "A fast, minimalist, 100% FOSS travel currency converter for Android—anchored around your home currency and travel country.",
+    description: [
+      "Kurva is a calm, offline-first native Android currency converter built around the Home currency + Travel country workflow. Anchor your home currency once (auto-detected from your device locale), pick the country you are visiting—Japan, Spain, Thailand, the US, or anywhere else—and see instantly what prices cost back home without charts, accounts, ads, or clutter.",
+      "Search effortlessly by country name (in English or Swedish), currency name, or ISO code, star your favorite currencies for one-tap access, and type smoothly on a built-in Material 3 Expressive numpad with haptic feedback and two-way conversion. Exchange rates are cached locally and calculated with exact BigDecimal arithmetic—no floating-point rounding bugs and zero tracking.",
+    ],
+    highlights: [
+      "Home currency + Travel country model with instant two-way swap and spring-animated Material 3 Expressive UI",
+      "Searchable country & currency picker (English & Swedish) with flags for shared currencies like the Eurozone and custom star favorites",
+      "Built-in tactile numpad with haptic feedback, copy/paste, hardware keyboard support, and one-tap light/dark theme toggle",
+      "Offline-first rate caching via open JSON feeds (no API key) with exact BigDecimal math and zero Google Play dependencies",
+    ],
+    specs: [
+      { label: "Built with", value: "Kotlin · Jetpack Compose" },
+      { label: "Target", value: "Android 15+ · Material 3 Expressive" },
+      { label: "Math & Storage", value: "BigDecimal · DataStore (offline)" },
+      { label: "Privacy", value: "Zero trackers · No ads" },
+    ],
+    releasesUrl: "https://github.com/fraggelabs/kurva/releases/latest",
+    category: "android",
+    status: "live",
+    year: "2026",
+    license: "GPL-3.0",
+    tags: ["Android", "Travel", "Offline-First", "Material 3 Expressive"],
+    cover: {
+      src: "/images/projects/kurva/icon.png",
+      alt: "Kurva Android currency converter app icon",
+      style: "app-icon",
+      tint: {
+        light: "#CFFAFE",
+        dark: "#0B222A",
+        accent: "#22D3EE",
+      },
+    },
+    ogImage: "/images/projects/kurva/feature-graphic.png",
+    screenshots: [
+      {
+        src: "/images/projects/kurva/screen-1.png",
+        alt: "Kurva main currency converter in light theme converting Japanese Yen to Swedish Krona",
+        caption: "Converter (Light) — Home currency anchored with tactile Material 3 numpad",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/kurva/screen-2.png",
+        alt: "Kurva country and currency picker in light theme with custom starred favorites",
+        caption: "Favorites & Picker (Light) — Star your frequent travel countries & currencies",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/kurva/screen-3.png",
+        alt: "Kurva two-way converter in dark theme converting Swedish Krona to Spain Euro",
+        caption: "Two-Way Swap (Dark) — Flip input direction without losing your home anchor",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/kurva/screen-4.png",
+        alt: "Kurva country search in dark theme showing individual flags for Eurozone countries",
+        caption: "Country Search (Dark) — Search by country, currency name, or ISO code",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+    ],
+    links: [
+      {
+        label: "Get it on Obtainium",
+        href: "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22app.kurva%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Ffraggelabs%2Fkurva%22%2C%22author%22%3A%22fraggelabs%22%2C%22name%22%3A%22Kurva%22%7D",
+        type: "obtainium",
+        primary: true,
+      },
+      {
+        label: "Source Code",
+        href: "https://github.com/fraggelabs/kurva",
+        type: "github",
+      },
+    ],
+  },
+  {
     slug: "pokebok",
     title: "PokeBok",
     tagline:
