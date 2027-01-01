@@ -54,7 +54,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
           <div
             role="tablist"
             aria-label="Filter projects by platform"
-            className="inline-flex flex-wrap items-center gap-1.5 rounded-full border border-border bg-surface p-1.5 shadow-sm"
+            className="inline-flex flex-wrap items-center gap-1 rounded-3xl border border-border bg-surface p-1.5 shadow-sm sm:gap-1.5 sm:rounded-full"
           >
             {filters.map((filter) => {
               const isActive = activeFilter === filter.value;
@@ -65,7 +65,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveFilter(filter.value)}
-                  className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold transition-all duration-200 cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 text-xs font-bold transition-all duration-200 cursor-pointer sm:gap-2 sm:px-4 sm:text-sm ${
                     isActive
                       ? "bg-accent text-accent-ink shadow-sm"
                       : "text-muted hover:bg-surface-muted hover:text-foreground"
