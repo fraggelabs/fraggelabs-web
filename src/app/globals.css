@@ -61,9 +61,9 @@ body {
 
 /* Per-project colorful M3 Expressive card surface using CSS custom properties */
 .project-tint-surface {
-  background-color: var(--tint-light);
+  background: var(--tint-light);
 }
 
 .dark .project-tint-surface {
-  background-color: var(--tint-dark);
+  background: var(--tint-dark);
 }
