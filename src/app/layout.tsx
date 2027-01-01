@@ -31,21 +31,30 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — Modern, Open-Source Android Apps & Web Projects`,
+    default: `${siteConfig.name} — Modern, Open-Source Apps & Web Projects`,
     template: `%s · ${siteConfig.name}`,
   },
   description: siteConfig.hero.subheadline,
   openGraph: {
-    title: `${siteConfig.name} — Modern, Open-Source Android Apps & Web Projects`,
+    title: `${siteConfig.name} — Modern, Open-Source Apps & Web Projects`,
     description: siteConfig.hero.subheadline,
     url: siteConfig.url,
     siteName: siteConfig.name,
     type: "website",
+    images: [
+      {
+        url: "/images/brand/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} — ${siteConfig.hero.headline}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} — Modern, Open-Source Android Apps`,
+    title: `${siteConfig.name} — Modern, Open-Source Apps & Web Projects`,
     description: siteConfig.hero.subheadline,
+    images: ["/images/brand/og-image.png"],
   },
 };
 

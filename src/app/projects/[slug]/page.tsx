@@ -51,6 +51,8 @@ export async function generateMetadata({
     };
   }
 
+  const ogImageUrl = project.ogImage ?? "/images/brand/og-image.png";
+
   return {
     title: project.title,
     description: project.tagline,
@@ -59,7 +61,13 @@ export async function generateMetadata({
       description: project.tagline,
       url: `${siteConfig.url}/projects/${project.slug}`,
       type: "article",
-      ...(project.ogImage ? { images: [{ url: project.ogImage }] } : {}),
+      images: [{ url: ogImageUrl }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} · ${siteConfig.name}`,
+      description: project.tagline,
+      images: [ogImageUrl],
     },
   };
 }
