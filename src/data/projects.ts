@@ -492,6 +492,92 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "smail",
+    title: "smail",
+    tagline:
+      "A minimalist, security-first, 100% FOSS Android email client built for custom domains and standard IMAP/SMTP providers.",
+    description: [
+      "smail is a calm, zero-bloat native Android email client designed specifically for people who own their domains and use clean, standards-based mail hosts like Purelymail, Migadu, or self-hosted IMAP/SMTP servers. Enter your address and smail automatically discovers IMAP & SMTP settings via Mozilla Autoconfig and DNS SRV—always showing discovered servers for your review before any password is sent.",
+      "Built with strict security defaults for everyday peace of mind: every email is sanitized and rendered in a zero-JavaScript WebView with remote tracking pixels blocked by default, phishing-link warnings, TLS 1.3/1.2 enforcement, and AES-256-GCM credential encryption via Google Tink and Android Keystore. Supports custom-domain sender aliases, colored IMAP labels, scheduled WorkManager sync (zero push bloat), offline FTS4 search, and 10 curated Material 3 Expressive themes.",
+    ],
+    highlights: [
+      "Built for custom domains with Thunderbird-style IMAP/SMTP autoconfig and automatic reply alias matching",
+      "Hardened by default: zero-JavaScript email reader, tracking-pixel blocking, phishing-link warnings, and Tink AES-256-GCM vault",
+      "Colored IMAP labels, custom folders, offline FTS4 instant search, and battery-friendly scheduled WorkManager sync (no push services)",
+      "Material 3 Expressive UI for Android 14+ with Dynamic Color and 10 curated solid & gradient themes in light and dark mode",
+    ],
+    specs: [
+      { label: "Built with", value: "Kotlin · Jetpack Compose" },
+      { label: "Protocols", value: "IMAP · SMTP (TLS 1.2 / 1.3)" },
+      { label: "Security", value: "Zero-JS reader · Tink AES-256" },
+      { label: "Privacy", value: "Zero push · Zero trackers" },
+    ],
+    releasesUrl: "https://github.com/fraggelabs/smail/releases/latest",
+    category: "android",
+    status: "live",
+    year: "2027",
+    license: "GPL-3.0",
+    tags: ["Android", "Email", "IMAP/SMTP", "Security-First"],
+    cover: {
+      src: "/images/projects/smail/icon.png",
+      alt: "smail Android email client app icon",
+      style: "app-icon",
+      tint: {
+        light: "#DDE8EE",
+        dark: "#0E2431",
+        accent: "#38BDF8",
+      },
+    },
+    ogImage: "/images/projects/smail/feature-graphic.png",
+    screenshots: [
+      {
+        src: "/images/projects/smail/screen-1.png",
+        alt: "smail minimalist inbox in light theme",
+        caption: "Inbox (Light) — Calm, clutter-free mail with colored IMAP labels",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/smail/screen-2.png",
+        alt: "smail hardened message reader in light theme",
+        caption: "Message Reader (Light) — Zero-JS sanitized view & tracking-pixel blocker",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/smail/screen-3.png",
+        alt: "smail inbox in Aurora dark theme",
+        caption: "Aurora Dark Theme — Expressive Material 3 dark palette & swipe actions",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+      {
+        src: "/images/projects/smail/screen-4.png",
+        alt: "smail settings screen in Sunset dark theme",
+        caption: "Settings (Sunset Dark) — Custom aliases, scheduled sync & 10 curated themes",
+        orientation: "portrait",
+        width: 1080,
+        height: 2400,
+      },
+    ],
+    links: [
+      {
+        label: "Get it on Obtainium",
+        href: "https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Ffraggelabs%2Fsmail",
+        type: "obtainium",
+        primary: true,
+      },
+      {
+        label: "Source Code",
+        href: "https://github.com/fraggelabs/smail",
+        type: "github",
+      },
+    ],
+  },
+  {
     slug: "pokebok",
     title: "PokeBok",
     tagline:
