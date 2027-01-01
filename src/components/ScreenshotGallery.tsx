@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { Expand } from "lucide-react";
-import { useState, type CSSProperties } from "react";
+import { ChevronLeft, ChevronRight, Expand } from "lucide-react";
+import { useRef, useState, type CSSProperties } from "react";
 import { Lightbox } from "@/components/Lightbox";
 import type { ProjectCoverTint, ProjectScreenshot } from "@/data/projects";
 
@@ -16,12 +16,55 @@ export function ScreenshotGallery({
   tint,
 }: ScreenshotGalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const scrollRef = useRef<HTMLDivElement>(null);
 
   if (screenshots.length === 0) return null;
 
   const indexed = screenshots.map((shot, index) => ({ shot, index }));
   const portraitItems = indexed.filter((item) => item.shot.orientation === "portrait");
   const landscapeItems = indexed.filter((item) => item.shot.orientation === "landscape");
+
+  function handlePortraitScroll() {
+    const el = scrollRef.current;
+    if (!el || portraitItems.length <= 1) return;
+
+    // If scrolled all the way to the right end, highlight the final slide
+    if (el.scrollLeft + el.clientWidth >= el.scrollWidth - 8) {
+      setCurrentSlide(portraitItems.length - 1);
+      return;
+    }
+
+    const leftPadding = 20; // matches px-5 on the mobile scroll track
+    const anchor = el.scrollLeft + leftPadding;
+    let closestIdx = 0;
+    let minDiff = Number.POSITIVE_INFINITY;
+
+    for (let i = 0; i < el.children.length; i += 1) {
+      const child = el.children[i] as HTMLElement;
+      const diff = Math.abs(child.offsetLeft - anchor);
+      if (diff < minDiff) {
+        minDiff = diff;
+        closestIdx = i;
+      }
+    }
+
+    setCurrentSlide(closestIdx);
+  }
+
+  function scrollToSlide(idx: number) {
+    const el = scrollRef.current;
+    if (!el) return;
+    const clamped = Math.max(0, Math.min(el.children.length - 1, idx));
+    const target = el.children[clamped] as HTMLElement | undefined;
+    if (!target) return;
+
+    setCurrentSlide(clamped);
+    el.scrollTo({
+      left: Math.max(0, target.offsetLeft - 20),
+      behavior: "smooth",
+    });
+  }
 
   const tintVars = {
     "--tint-light": tint.light,
@@ -37,14 +80,16 @@ export function ScreenshotGallery({
           className="project-tint-surface rounded-[2.25rem] border border-border/70 p-5 sm:p-8"
         >
           <div
-            className={`flex snap-x snap-mandatory gap-5 overflow-x-auto pb-2 sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 ${
+            ref={scrollRef}
+            onScroll={handlePortraitScroll}
+            className={`no-scrollbar -mx-5 flex snap-x snap-mandatory scroll-pl-5 gap-4 overflow-x-auto px-5 pb-1 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 ${
               portraitItems.length >= 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"
             }`}
           >
             {portraitItems.map(({ shot, index }) => (
               <figure
                 key={shot.src}
-                className="flex w-[76vw] max-w-[290px] shrink-0 snap-center flex-col items-center sm:w-auto sm:max-w-none"
+                className="flex w-[66vw] max-w-[248px] shrink-0 snap-start flex-col items-center sm:w-auto sm:max-w-none"
               >
                 <button
                   type="button"
@@ -57,7 +102,7 @@ export function ScreenshotGallery({
                     alt={shot.alt}
                     width={shot.width}
                     height={shot.height}
-                    sizes="(max-width: 640px) 76vw, (max-width: 1024px) 42vw, 280px"
+                    sizes="(max-width: 640px) 66vw, (max-width: 1024px) 42vw, 280px"
                     className="h-auto w-full object-contain"
                   />
                   <span className="pointer-events-none absolute right-3.5 bottom-3.5 inline-flex h-10 w-10 items-center justify-center rounded-full bg-accent text-accent-ink opacity-0 shadow-lg transition-all duration-200 group-hover:scale-105 group-hover:opacity-100">
@@ -72,6 +117,65 @@ export function ScreenshotGallery({
               </figure>
             ))}
           </div>
+
+          {/* Mobile carousel indicators & controls */}
+          {portraitItems.length > 1 && (
+            <div className="mt-5 flex items-center justify-between gap-2 sm:hidden">
+              <span className="shrink-0 rounded-full bg-surface/90 px-2.5 py-1 font-mono text-xs font-bold text-foreground shadow-sm backdrop-blur-md">
+                {currentSlide + 1} / {portraitItems.length}
+              </span>
+
+              <div
+                className="flex items-center justify-center gap-0.5"
+                role="tablist"
+                aria-label="Screenshot navigation"
+              >
+                {portraitItems.map(({ shot }, idx) => {
+                  const isCurrent = idx === currentSlide;
+                  return (
+                    <button
+                      key={shot.src}
+                      type="button"
+                      role="tab"
+                      aria-selected={isCurrent}
+                      aria-label={`View screenshot ${idx + 1} of ${portraitItems.length}`}
+                      onClick={() => scrollToSlide(idx)}
+                      className="flex items-center justify-center px-0.5 py-2 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                      <span
+                        className={`block h-2 rounded-full transition-all duration-300 ${
+                          isCurrent
+                            ? "w-5 bg-accent"
+                            : "w-1.5 bg-foreground/25 hover:bg-foreground/45"
+                        }`}
+                      />
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="flex shrink-0 items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => scrollToSlide(currentSlide - 1)}
+                  disabled={currentSlide === 0}
+                  aria-label="Previous screenshot"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface/90 text-foreground shadow-sm backdrop-blur-md transition-all hover:bg-surface active:scale-95 disabled:opacity-35 cursor-pointer disabled:cursor-default"
+                >
+                  <ChevronLeft className="h-4 w-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => scrollToSlide(currentSlide + 1)}
+                  disabled={currentSlide === portraitItems.length - 1}
+                  aria-label="Next screenshot"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-surface/90 text-foreground shadow-sm backdrop-blur-md transition-all hover:bg-surface active:scale-95 disabled:opacity-35 cursor-pointer disabled:cursor-default"
+                >
+                  <ChevronRight className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+          )}
         </div>
       )}
 

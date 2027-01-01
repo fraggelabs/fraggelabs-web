@@ -102,6 +102,8 @@ export default async function ProjectPage({
   }
 
   const otherProjects = projects.filter((item) => item.slug !== project.slug);
+  const hasMobileCarousel =
+    project.screenshots.filter((s) => s.orientation === "portrait").length > 1;
 
   const tintVars = {
     "--tint-light": project.cover.tint.light,
@@ -240,7 +242,12 @@ export default async function ProjectPage({
                 Screenshots
               </h2>
             </div>
-            <p className="text-xs font-medium text-muted">
+            <p className="text-xs font-medium text-muted sm:hidden">
+              {hasMobileCarousel
+                ? "Swipe to browse · Tap to expand"
+                : "Tap any screenshot to inspect full size"}
+            </p>
+            <p className="hidden text-xs font-medium text-muted sm:block">
               Click any screenshot to inspect full size
             </p>
           </div>
